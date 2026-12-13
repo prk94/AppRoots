@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AppRoots</title>
+<meta name="claude:search" content="Home page of AppRoots, an Android app that lists the apps on a phone grouped by the country their publisher comes from, including hidden apps. It explains what the app shows, how a country is decided and how privacy is kept, beside a drawing of the app's home screen. Deep blue bands and white sections, like a modern app landing page.">
+<meta name="description" content="AppRoots lists every app on your Android phone by the country its publisher comes from, hidden apps included. Works offline; collects nothing.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#12306f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="deep">
+  <div class="band top">
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="AppRoots home">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="15" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><ellipse cx="15" cy="17" rx="4.6" ry="11" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4.5 17h21M6.2 11.5h17.6M6.2 22.5h17.6" stroke="currentColor" stroke-width="2"/><circle cx="25.5" cy="6.5" r="4" fill="#ff8a7a"/></svg>
+        AppRoots
+      </a>
+      <nav class="links" aria-label="Site">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </div>
+  <div class="band hero-band">
+    <div class="hero">
+      <div>
+        <h1>See where every app on your phone comes from.</h1>
+        <p class="lead">AppRoots lists the apps installed on your Android phone by their publisher’s home country, each with its real icon. Apps that keep out of your app drawer are listed too, and marked Hidden.</p>
+        <div class="cta">
+          <a class="btn" href="#how">See how it works</a>
+          <span class="note">For Android 8.0 and newer. Coming soon.</span>
+        </div>
+      </div>
+      <figure class="art">
+        <svg class="globe" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width=".7" aria-hidden="true"><circle cx="100" cy="100" r="96"/><ellipse cx="100" cy="100" rx="66" ry="96"/><ellipse cx="100" cy="100" rx="32" ry="96"/><path d="M100 4v192M4 100h192M17 52h166M17 148h166M41 24h118M41 176h118"/></svg>
+        <div class="phone" role="img" aria-label="The AppRoots home screen with sample data: 41 apps from 3 countries, 3 of them hidden, listed under United States, India, Japan and Unknown origin.">
+          <div class="screen" aria-hidden="true">
+            <div class="status"><span>9:41</span><i></i></div>
+            <div class="bar">AppRoots<b>i</b></div>
+            <div class="sum">
+              <p>Where the apps on this phone come from</p>
+              <div class="figs"><span><b>41</b>apps</span><span><b>3</b>countries</span><span class="hot"><b>3</b>hidden</span></div>
+            </div>
+            <div class="search"><svg width="15" height="15" viewBox="0 0 16 16"><circle cx="6.5" cy="6.5" r="4.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 10l4.2 4.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>Search apps, packages or publishers</div>
+            <div class="chips"><span>Hidden only</span><span>System components</span></div>
+            <p class="label">Countries</p>
+            <div class="card"><span class="flag us"></span><p class="t">United States<span class="n">18</span></p><p class="ic"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></p></div>
+            <div class="card"><span class="flag in"></span><p class="t">India<span class="n">11</span></p><p class="ic"><i></i><i></i><i></i><i></i><i></i><em>1 hidden</em></p></div>
+            <div class="card"><span class="flag jp"></span><p class="t">Japan<span class="n">4</span></p><p class="ic"><i></i><i></i><i></i><i></i></p></div>
+            <div class="card"><span class="flag">?</span><p class="t">Unknown origin<span class="n">8</span></p><p class="ic"><i></i><i></i><i></i><i></i><i></i><em>2 hidden</em></p></div>
+          </div>
+        </div>
+        <figcaption class="caption">The app’s home screen, with sample data</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="features" class="band" aria-labelledby="h-features">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="h-features">Every app, filed under its home country</h2>
+        <p class="lead">Open AppRoots and your apps are already sorted. Tap a country to see its apps.</p>
+      </div>
+      <div class="grid">
+        <div class="feature">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>
+          <h3>Grouped by country</h3>
+          <p>Every installed app sits under its publisher’s home country, with a count for each.</p>
+        </div>
+        <div class="feature">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg>
+          <h3>Real icons and details</h3>
+          <p>Each app shows its own icon, name and package name, and says how its country was found.</p>
+        </div>
+        <div class="feature">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/><path d="M4 20 20 4"/></svg>
+          <h3>Hidden apps, marked</h3>
+          <p>Apps with no icon in your app drawer are listed with the rest and marked Hidden.</p>
+        </div>
+        <div class="feature">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+          <h3>Search and filter</h3>
+          <p>Find apps by name, package or publisher, or show only the hidden ones.</p>
+        </div>
+        <div class="feature">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 10v5.5M12 7v.01"/></svg>
+          <h3>One tap to App info</h3>
+          <p>Tap an app to open Android’s App info page, where you can look closer or uninstall it.</p>
+        </div>
+        <div class="feature">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3.5V14H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M19 9h1a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1v3l-3.5-3H12"/></svg>
+          <h3>English and Marathi</h3>
+          <p>Both languages, light and dark themes, and large text sizes, all without overlapping.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="band" aria-labelledby="h-how">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="h-how">How the country is decided</h2>
+        <p class="lead">AppRoots checks two clues in order and stops at the first one that answers. It doesn’t guess beyond them.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <code>com.whatsapp</code>
+          <svg class="arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          <p class="clue"><b>1. Known publisher</b><span>On AppRoots’ list of about 150 publishers, as Meta</span></p>
+          <svg class="arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          <p class="result"><span class="flag us"></span>United States</p>
+        </div>
+        <div class="step">
+          <code>in.example.shop</code>
+          <svg class="arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          <p class="clue"><b>2. Country domain</b><span>Not a known publisher, but it starts with .in</span></p>
+          <svg class="arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          <p class="result"><span class="flag in"></span>India</p>
+        </div>
+        <div class="step">
+          <code>com.example.notes</code>
+          <svg class="arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          <p class="clue"><b>No clue found</b><span>Unknown publisher, and .com says nothing about a country</span></p>
+          <svg class="arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          <p class="result"><span class="flag">?</span>Unknown origin</p>
+        </div>
+      </div>
+      <p class="small">The country is the publisher’s home country. It doesn’t say where an app’s servers are or where your data is kept, and companies change hands, so treat it as a well-informed estimate. Codes often used as brand names, such as .io, .me and .ai, are ignored.</p>
+    </div>
+  </section>
+
+  <section id="hidden" class="band" aria-labelledby="h-hidden">
+    <div class="wrap split">
+      <div class="text">
+        <h2 id="h-hidden">Hidden apps are listed, not left out</h2>
+        <p class="lead">An app counts as hidden when it has no icon in your app drawer: it never had one, or it switched it off. AppRoots lists these with everything else and marks them, and the Hidden only filter shows just those.</p>
+        <p>Hidden doesn’t mean harmful. Keyboards, plug-ins and many parts of Android have no icon. A hidden app you don’t recognise is worth a closer look: tap it to open its App info page.</p>
+      </div>
+      <div>
+        <div class="rows" role="img" aria-label="Three sample app rows: Print Service and Keyboard Themes are marked Hidden, Notes is not.">
+          <div class="row" aria-hidden="true"><i class="app a1"></i><div><b>Print Service</b><span>Origin not known</span><code>com.example.print</code><p class="tags"><span class="tag hid">Hidden</span><span class="tag">System</span></p></div></div>
+          <div class="row" aria-hidden="true"><i class="app a2"></i><div><b>Keyboard Themes</b><span>Guessed from package domain .in</span><code>in.example.keyboard.themes</code><p class="tags"><span class="tag hid">Hidden</span></p></div></div>
+          <div class="row" aria-hidden="true"><i class="app a3"></i><div><b>Notes</b><span>Origin not known</span><code>com.example.notes</code></div></div>
+        </div>
+        <p class="sample">Sample data</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy" class="band deep" aria-labelledby="h-privacy">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="h-privacy">Your app list never leaves your phone</h2>
+        <p class="lead">AppRoots does all its work on your phone and collects nothing.</p>
+      </div>
+      <div class="trio">
+        <div><h3>No internet permission</h3><p>Android doesn’t let AppRoots go online at all, so it can’t send your app list anywhere.</p></div>
+        <div><h3>Nothing saved</h3><p>No account, no database, no files. Phone backups of the app are switched off.</p></div>
+        <div><h3>Nothing watching</h3><p>No ads, analytics, crash reporting or trackers of any kind.</p></div>
+      </div>
+      <p class="more">Read the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms &amp; Conditions</a>.</p>
+    </div>
+  </section>
+
+  <section id="faq" class="band" aria-labelledby="h-faq">
+    <div class="wrap faq">
+      <div class="head"><h2 id="h-faq">Questions</h2></div>
+      <details>
+        <summary>Why does AppRoots need to see all my apps?</summary>
+        <p>Android hides most installed apps from other apps unless they hold the “query all packages” permission. AppRoots needs it to list every app, hidden ones included. The list never leaves your phone.</p>
+      </details>
+      <details>
+        <summary>Is the country always right?</summary>
+        <p>No. It comes from a list of publishers and from package names, and companies change hands. When AppRoots can’t tell, it says Unknown origin rather than guess.</p>
+      </details>
+      <details>
+        <summary>Can AppRoots remove or block apps?</summary>
+        <p>No. Tapping an app opens Android’s own App info page, and you decide what to do there.</p>
+      </details>
+      <details>
+        <summary>Which phones does it run on?</summary>
+        <p>Android phones and tablets with Android 8.0 or newer.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="get" class="band" aria-labelledby="h-get">
+    <div class="wrap get">
+      <div>
+        <h2 id="h-get">Get AppRoots</h2>
+        <p>AppRoots isn’t in app stores yet. Download links will be posted here at release. It needs Android 8.0 or newer.</p>
+        <p>Questions or ideas: approots.support@gmail.com</p>
+      </div>
+      <a class="mail" href="mailto:approots.support@gmail.com">Email us</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot band">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="AppRoots home">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="15" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><ellipse cx="15" cy="17" rx="4.6" ry="11" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4.5 17h21M6.2 11.5h17.6M6.2 22.5h17.6" stroke="currentColor" stroke-width="2"/><circle cx="25.5" cy="6.5" r="4" fill="#ff8a7a"/></svg>
+      AppRoots
+    </a>
+    <nav aria-label="Legal">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="mailto:approots.support@gmail.com">approots.support@gmail.com</a>
+    </nav>
+    <p>© 2026 AppRoots. Android is a trademark of Google LLC. Figtree font under the SIL Open Font License.</p>
+  </div>
+</footer>
+</body>
+</html>
