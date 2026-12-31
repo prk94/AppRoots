@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AppRoots</title>
 <meta name="claude:search" content="Home page of AppRoots, an Android app that lists the apps on a phone grouped by the country their publisher comes from, including hidden apps. It explains what the app shows, how a country is decided and how privacy is kept, beside a drawing of the app's home screen. Deep blue bands and white sections, like a modern app landing page.">
-<meta name="description" content="AppRoots lists every app on your Android phone by the country its publisher comes from, hidden apps included. Works offline; collects nothing.">
+<meta name="description" content="AppRoots lists the apps on your Android phone by the likely country of their publisher, hidden apps included. Works offline; collects nothing.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#16294d">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AppRoots">
 <meta property="og:title" content="AppRoots: where the apps on your phone come from">
-<meta property="og:description" content="AppRoots lists every app on your Android phone by the country its publisher comes from, hidden apps included. Works offline; collects nothing.">
+<meta property="og:description" content="AppRoots lists the apps on your Android phone by the likely country of their publisher, hidden apps included. Works offline; collects nothing.">
 <meta property="og:image" content="https://prk94.github.io/AppRoots/logo-512.png">
 <meta name="twitter:card" content="summary">
 <link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
@@ -40,8 +40,8 @@
     <div class="hero">
       <div>
         <img class="hero-logo" src="logo.webp" width="88" height="88" alt="AppRoots logo">
-        <h1>See where every app on your phone comes from.</h1>
-        <p class="lead">AppRoots lists the apps installed on your Android phone by their publisher’s home country, each with its real icon. Apps that keep out of your app drawer are listed too, and marked Hidden.</p>
+        <h1>See where the apps on your phone come from.</h1>
+        <p class="lead">AppRoots lists the apps installed on your Android phone by the likely home country of their publisher, each with its real icon. Apps that keep out of your app drawer are listed too, and marked Hidden.</p>
         <div class="cta">
           <a class="btn" href="#how">See how it works</a>
           <span class="note">For Android 8.0 and newer. Coming soon.</span>
@@ -75,24 +75,24 @@
   <section id="features" class="band" aria-labelledby="h-features">
     <div class="wrap">
       <div class="head">
-        <h2 id="h-features">Every app, filed under its home country</h2>
+        <h2 id="h-features">Your apps, filed under their likely home country</h2>
         <p class="lead">Open AppRoots and your apps are already sorted. Tap a country to see its apps.</p>
       </div>
       <div class="grid">
         <div class="feature">
           <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>
           <h3>Grouped by country</h3>
-          <p>Every installed app sits under its publisher’s home country, with a count for each.</p>
+          <p>Each app sits under the likely home country of its publisher, with a count for each. Apps it can’t place go under Unknown origin.</p>
         </div>
         <div class="feature">
           <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg>
           <h3>Real icons and details</h3>
-          <p>Each app shows its own icon, name and package name, and says how its country was found.</p>
+          <p>Each app shows its own icon, name and package name, and says how its country was worked out. A name that can’t be confirmed is marked Check name.</p>
         </div>
         <div class="feature">
           <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/><path d="M4 20 20 4"/></svg>
           <h3>Hidden apps, marked</h3>
-          <p>Apps with no icon in your app drawer are listed with the rest and marked Hidden.</p>
+          <p>Apps that your app drawer doesn’t show are listed with the rest and marked Hidden.</p>
         </div>
         <div class="feature">
           <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
@@ -117,13 +117,13 @@
     <div class="wrap">
       <div class="head">
         <h2 id="h-how">How the country is decided</h2>
-        <p class="lead">AppRoots checks two clues in order and stops at the first one that answers. It doesn’t guess beyond them.</p>
+        <p class="lead">AppRoots checks two clues in the app’s package name, in order, and stops at the first one that answers. Both are estimates, and it says so.</p>
       </div>
       <div class="steps">
         <div class="step">
           <code>com.whatsapp</code>
           <svg class="arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-          <p class="clue"><b>1. Known publisher</b><span>On AppRoots’ list of about 150 publishers, as Meta</span></p>
+          <p class="clue"><b>1. Known publisher</b><span>Matches Meta on AppRoots’ list of about 190 publishers</span></p>
           <svg class="arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
           <p class="result"><span class="flag us"></span>United States</p>
         </div>
@@ -142,7 +142,7 @@
           <p class="result"><span class="flag">?</span>Unknown origin</p>
         </div>
       </div>
-      <p class="small">The country is the publisher’s home country. It doesn’t say where an app’s servers are or where your data is kept, and companies change hands, so treat it as a well-informed estimate. Codes often used as brand names, such as .io, .me and .ai, are ignored.</p>
+      <p class="small">The country is the publisher’s home country. It doesn’t say where an app’s servers are or where your data is kept, and companies change hands, so treat it as an estimate. Every app chooses its own package name, so a match isn’t proof of who made the app: AppRoots marks apps that use a well-known publisher’s name but didn’t come with the phone or from Google Play. Where a publisher is owned by a company in another country, the app’s details name the owner. Codes often used as brand names, such as .io, .me and .ai, are ignored.</p>
     </div>
   </section>
 
@@ -150,7 +150,7 @@
     <div class="wrap split">
       <div class="text">
         <h2 id="h-hidden">Hidden apps are listed, not left out</h2>
-        <p class="lead">An app counts as hidden when it has no icon in your app drawer: it never had one, or it switched it off. AppRoots lists these with everything else and marks them, and the Hidden only filter shows just those.</p>
+        <p class="lead">An app counts as hidden when your app drawer doesn’t show it: it never had an icon there, or its icon is switched off. AppRoots lists these with everything else and marks them, and the Hidden only filter shows just those.</p>
         <p>Hidden doesn’t mean harmful. Keyboards, plug-ins and many parts of Android have no icon. A hidden app you don’t recognise is worth a closer look: tap it to open its App info page.</p>
       </div>
       <div>
@@ -172,7 +172,7 @@
       </div>
       <div class="trio">
         <div><h3>No internet permission</h3><p>Android doesn’t let AppRoots go online at all, so it can’t send your app list anywhere.</p></div>
-        <div><h3>Nothing saved</h3><p>No account, no database, no files. Phone backups of the app are switched off.</p></div>
+        <div><h3>Your app list is never saved</h3><p>No account and no database. The app saves one thing: that you accepted its opening notice. Phone backups of the app are switched off.</p></div>
         <div><h3>Nothing watching</h3><p>No ads, analytics, crash reporting or trackers of any kind.</p></div>
       </div>
       <p class="more">Read the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms &amp; Conditions</a>.</p>
@@ -184,11 +184,15 @@
       <div class="head"><h2 id="h-faq">Questions</h2></div>
       <details>
         <summary>Why does AppRoots need to see all my apps?</summary>
-        <p>Android hides most installed apps from other apps unless they hold the “query all packages” permission. AppRoots needs it to list every app, hidden ones included. The list never leaves your phone.</p>
+        <p>Android hides most installed apps from other apps unless they hold the “query all packages” permission. AppRoots needs it to list your apps, hidden ones included. The list never leaves your phone.</p>
+        </details>
+        <details>
+          <summary>Does AppRoots show every app on my phone?</summary>
+          <p>It shows the apps of the profile it is installed in. Apps in a work profile, in Android’s Private Space or belonging to another user of the phone aren’t listed, and AppRoots tells you when the phone has such a profile. Background parts of Android are left out until you turn on System components.</p>
       </details>
       <details>
         <summary>Is the country always right?</summary>
-        <p>No. It comes from a list of publishers and from package names, and companies change hands. When AppRoots can’t tell, it says Unknown origin rather than guess. To check any app, tap it and open its Google Play page: under App support, About the developer shows the developer’s country.</p>
+        <p>No. It comes from each app’s package name, which the app chooses itself, checked against a list of publishers, and companies change hands. When AppRoots can’t tell, it says Unknown origin rather than guess. To check any app, tap it and open its Google Play page: under App support, About the developer shows the developer’s country.</p>
       </details>
       <details>
         <summary>Why doesn’t AppRoots read the developer’s country from Google Play itself?</summary>

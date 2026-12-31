@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AppRoots privacy policy</title>
-<meta name="claude:search" content="Privacy policy for the AppRoots Android app and website. It explains that the app reads the list of installed apps only on the phone, has no internet permission, and collects, stores and shares no personal data. A short summary panel, a row of section links and numbered sections in one reading column under a deep blue header.">
+<meta name="claude:search" content="Privacy policy for the AppRoots Android app and website. It explains that the app reads the list of installed apps only on the phone, has no internet permission, and collects and shares no personal data. A short summary panel, a row of section links and numbered sections in one reading column under a deep blue header.">
 <meta name="description" content="AppRoots privacy policy: the app reads your installed apps on your phone only, has no internet permission, and collects no personal data.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
@@ -38,7 +38,7 @@
   <div class="band doc-band">
     <div class="doc doc-head">
       <h1>Privacy Policy</h1>
-      <p class="note">Effective 16 December 2026</p>
+      <p class="note">Effective 1 January 2027</p>
     </div>
   </div>
 </header>
@@ -60,9 +60,10 @@
     <aside class="short" aria-labelledby="h-short">
       <h2 id="h-short">In short</h2>
       <ul>
-        <li>AppRoots doesn’t collect, store, share or sell any personal data.</li>
+        <li>AppRoots doesn’t collect, share or sell any personal data, and it never saves your app list.</li>
+        <li>The only thing the app saves on your phone is a note that you accepted its opening notice.</li>
         <li>It reads the list of apps on your phone so it can show where they come from. That list stays on your phone: AppRoots has no internet permission, so it can’t send anything anywhere.</li>
-        <li>If you tap Open in Google Play, Google Play (or your browser) opens that one app’s page. AppRoots itself still sends nothing.</li>
+        <li>If you tap Open in Google Play or Privacy Policy, Google Play or your browser opens that page. AppRoots itself still sends nothing.</li>
         <li>There are no accounts, ads, analytics, crash reporting or trackers.</li>
       </ul>
     </aside>
@@ -74,14 +75,16 @@
 
     <section id="reads" aria-labelledby="h-reads">
       <h2 id="h-reads">What the app reads on your phone</h2>
-      <p>To do its job, AppRoots asks Android for the list of apps installed on your phone, including apps with no icon in your app drawer. For this it uses Android’s “query all packages” permission (<code>QUERY_ALL_PACKAGES</code>). For each app it reads:</p>
+      <p>To do its job, AppRoots asks Android for the list of apps installed on your phone, including apps that your app drawer doesn’t show. It reads only the apps of the profile it is installed in, not a work profile, Private Space or another user’s apps. For this it uses Android’s “query all packages” permission (<code>QUERY_ALL_PACKAGES</code>). For each app it reads:</p>
       <ul>
         <li>its package name, for example <code>com.example.notes</code>;</li>
         <li>its name and icon;</li>
-        <li>whether it is a system app, whether it is turned on, and whether it has an icon in the app drawer;</li>
+        <li>whether it is a system app, whether it is turned on, and whether the app drawer shows it;</li>
         <li>which app store installed it, if Android knows, used only to tell you whether Google Play is likely to have a page for it;</li>
-        <li>when it was last updated, used only to know when to refresh its icon.</li>
+        <li>when it was last updated, used only to know when to refresh its name and icon.</li>
       </ul>
+      <p>AppRoots also asks Android whether the phone has another profile, such as a work profile, only to tell you that apps there aren’t listed.</p>
+      <p>The first time you open AppRoots, it shows a notice explaining this and reads nothing until you agree.</p>
       <p>AppRoots uses this only to show you the list, to work out each app’s likely country of origin, and to let you search and filter it. All of this happens on your phone.</p>
     </section>
 
@@ -93,7 +96,9 @@
     <section id="kept" aria-labelledby="h-kept">
       <h2 id="h-kept">What stays on your phone</h2>
       <ul>
-        <li>AppRoots creates no files or databases. App icons are kept in memory while the app is open, and released when you close it or when Android needs the memory.</li>
+        <li>AppRoots saves one small setting on your phone: that you accepted its opening notice, so it isn’t shown again. It holds no information about you or your apps, and it is deleted when you uninstall AppRoots or clear its data.</li>
+        <li>AppRoots creates no database and never writes your app list to storage. App names and icons are kept in memory while the app is open, and released when you close it or when Android needs the memory.</li>
+        <li>If you tap Copy package name, that one app’s package name is placed on your phone’s clipboard, where you can paste it into other apps. Nothing is copied unless you tap.</li>
         <li>Your search text and filter choices are kept by Android only so the screen can be restored if Android closes the app in the background. They are cleared when you remove AppRoots from your recent apps.</li>
         <li>Android backup and phone-to-phone transfer are switched off for AppRoots, so nothing from the app is copied to your Google account or to another phone.</li>
       </ul>
@@ -109,6 +114,7 @@
       <p>Tapping an app shows its details inside AppRoots. From there you can choose to open:</p>
       <ul>
         <li><b>Google Play.</b> Android opens that app’s page in the Google Play app, or on play.google.com in your browser if Google Play isn’t installed, so you can see who publishes it. AppRoots doesn’t send anything itself: Google Play or your browser loads the page, and Google handles that visit under its own privacy policy. This happens only when you tap the button, and only for that one app.</li>
+        <li><b>Privacy Policy.</b> The app’s link to this policy opens this page in your browser. Your browser loads it, not AppRoots.</li>
         <li><b>App info.</b> Android’s own settings page for that app. AppRoots itself never changes, turns off or uninstalls other apps.</li>
       </ul>
     </section>
@@ -141,6 +147,7 @@
     <section id="security" aria-labelledby="h-security">
       <h2 id="h-security">Security</h2>
       <p>Because AppRoots keeps everything on your phone and can’t go online, your app list is as safe as your phone itself. Keep your phone locked and up to date.</p>
+      <p>On Android 12 and later, AppRoots stops other apps from drawing over its screens, using Android’s “hide overlay windows” permission (<code>HIDE_OVERLAY_WINDOWS</code>), which Android grants automatically. On Android 13 and later, it also keeps its screen out of the recent-apps preview. No app can be guaranteed free of security flaws; if you find one, please email us.</p>
     </section>
 
     <section id="changes" aria-labelledby="h-changes">
